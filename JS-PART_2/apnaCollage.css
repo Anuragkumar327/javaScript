@@ -1,0 +1,14 @@
+*{
+    background-color: black;
+    color: white;
+}
+
+.heading{
+    color: blue;
+    background-color: yellow;
+}
+
+button{
+    background-color: aqua;
+    color: black;
+}

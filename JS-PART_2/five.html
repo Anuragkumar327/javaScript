@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Dom Manupulation </title>
+</head>
+<body style="background-color: black; color: white;">
+    <ul class="language">
+
+        <li>JavaScript</li>
+
+    </ul>
+    
+</body>
+<script>
+
+function addlanguage(langName){
+  const li = document.createElement('li');
+   li.innerHTML= `${langName}`
+   document.querySelector('.language').appendChild(li)
+}
+
+addlanguage("python")
+addlanguage("typeScript")
+
+// Adding the Language in More optimize way
+// via function calling
+
+// this is mor optimize way of writing code
+
+function addOptiLanguage(langName){
+    const li = document.createElement('li');
+    const addText = document.createTextNode(langName)
+    li.appendChild(addText)
+    document.querySelector('.language').appendChild(li)
+}
+addOptiLanguage("Numpy")
+
+// for practise
+
+function addvalue(langValue){
+    const li = document.createElement('li');
+    const addatext = document.createTextNode(langValue)
+    li.appendChild(addatext)
+    document.querySelector('.language').appendChild(li)
+}
+
+addvalue("PAndas")
+
+//  EDIT THE IN THE JS in the Dom part 
+const secondLang = document.querySelector("li:nth-child(2)")
+
+// secondLang.innerHTML = "Mojo" 
+// this is not so much optimize way of doing this 
+
+const newLi = document.querySelector('li')
+newLi.textContent = "Mojo"
+
+secondLang.replaceWith("newLi")
+
+
+// Editing the third value  
+// replacing the value     n      
+
+const thirdValue = document.querySelector("li:nth-child(3)")
+
+const chngeLi = document.querySelector('li')
+chngeLi.textContent = " RUST Language "
+
+thirdValue.replaceWith(chngeLi)
+
+// another value for reppacing
+
+thirdValue.innerHTML = "MAnhjodaro"
+
+// Tbis is also the best way for changing the value in the more optimize way
+
+
+
+// code ka parent-> <ul class="language">
+
+
+    // replacing the first value 
+
+    const firstValue = document.querySelector("li:nth-child(1)")
+
+    const FirstOne = document.querySelector('li')
+    FirstOne.textContent = " React js"
+    firstValue.replaceWith(FirstOne)
+
+    // firstValue.innerHTML = "Node js"
+
+
+
+
+
+// For Editing the Value for DON We have 2 methord :->
+
+// replacewith & selecting the child and manupulate the value with :->> innerHTML
+
+
+// For removing the Value 
+
+// R-E-M-O-V-E
+
+const lastlang = document.querySelector('li:last-child')
+lastlang.remove()
+
+// PAndas is removed in this 
+
+// if we have to remove the mid value then :->
+
+const midLang = document.querySelector('li:nt-child(1)');
+midLang.remove()
+
+
+
+  
+</script>
+</html>

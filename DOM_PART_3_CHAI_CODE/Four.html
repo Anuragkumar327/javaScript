@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>chai aur code</title>
+</head>
+
+<body style="background-color:black; color:beige;">
+
+  <ul class="language">
+    <li>JavaScript</li>
+    <li>Python</li>
+  </ul>
+
+</body>
+
+<script>
+
+// Function to add a new language
+function addoptiLanguage(langName){
+  const li = document.createElement("li");
+  const addText = document.createTextNode(langName);
+  li.appendChild(addText);
+
+  document.querySelector(".language").appendChild(li);
+}
+
+// calling the function
+addoptiLanguage("Java");
+addoptiLanguage("C++");
+
+// Edit the second element
+const seconLang = document.querySelector("li:nth-child(2)");
+seconLang.innerHTML = "Mojo";
+
+// edit the third language
+const thirdLang = document.querySelector("li:nth-child(3)");
+thirdLang.innerHTML = "Go Language";
+
+// ading th fitth langauage'
+const fifthLang = document.querySelector("li:nt-child(1)");
+fifthLang.innerHTML = "RUST";
+
+console.log(seconLang);
+console.log(thirdLang);
+</script>
+
+</html>

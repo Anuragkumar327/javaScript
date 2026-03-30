@@ -1,0 +1,9 @@
+#box{
+    height: 100px;
+    width: 100px;
+    background-color: lightcoral;
+    color: black;
+    border-radius: 10px;
+    border-color: black;
+    border: 2px solid black;
+}

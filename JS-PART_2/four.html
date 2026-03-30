@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code</title>
+</head>
+<body style="background-color: black; color: whitesmoke;">
+    
+</body>
+<script>
+    const div = document.createElement('h1');
+    console.log(div); // new Element is created
+
+    div.className = "main"
+    div.id = Math.random(Math.random() * 10 + 1);
+
+    div.setAttribute("title","generated Title");
+    // this overRide the value
+
+    div.style.backgroundColor = "green";
+    div.style.padding = "12px";
+
+    div.innerText = "Chai Aur code" ;
+    // this enitially save the time  direct encoding happen in this directly places the value 
+
+const addtext = document.createTextNode("Chai aur code")
+
+div.appendChild(addtext)
+
+document.body.appendChild(div)
+    
+
+</script>
+</html>
